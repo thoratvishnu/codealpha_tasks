@@ -117,13 +117,13 @@ CodeAlpha_Web_Scraping_analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/thoratvishnu/codealpha_tasks.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd CodeAlpha_Web_Scraping_analysis
+cd codealpha_tasks
 ```
 
 ### 3. Create a virtual environment
